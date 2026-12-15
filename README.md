@@ -3,7 +3,6 @@
 [![Unity](https://img.shields.io/badge/Unity-6000.0.30f1-black?logo=unity)](https://unity.com/releases/editor/whats-new/6000.0.30)
 [![Render Pipeline](https://img.shields.io/badge/URP-17.0.3-blue)](Packages/manifest.json)
 [![License](https://img.shields.io/github/license/Ritail/Unity_2D_Architectural_Generator)](LICENSE)
-[![Latest Release](https://img.shields.io/github/v/release/Ritail/Unity_2D_Architectural_Generator?include_prereleases&label=release)](https://github.com/Ritail/Unity_2D_Architectural_Generator/releases)
 [![Repo Size](https://img.shields.io/github/repo-size/Ritail/Unity_2D_Architectural_Generator)](https://github.com/Ritail/Unity_2D_Architectural_Generator)
 [![Top Language](https://img.shields.io/github/languages/top/Ritail/Unity_2D_Architectural_Generator)](https://github.com/Ritail/Unity_2D_Architectural_Generator)
 
@@ -25,9 +24,8 @@ Outil de génération architecturale procédurale 2D développé avec Unity 6.
 5. [Repository Structure](#repository-structure)
 6. [Installation](#installation)
 7. [Usage](#usage)
-8. [Releases](#releases)
-9. [Dependencies](#dependencies)
-10. [Credits and License](#credits-and-license)
+8. [Dependencies](#dependencies)
+9. [Credits and License](#credits-and-license)
 
 ### Overview
 
@@ -58,7 +56,6 @@ The result depends only on the **seed**: the same seed always produces the same 
 | Package | `com.ritail.procedural-dungeon-generator` 1.0.0 (minimum Unity `6000.0`) |
 | Namespace / Assembly | `Unity2DArchitecturalGenerator` / `Unity2DArchitecturalGenerator.DungeonGenerator` |
 | License | MIT (see [LICENSE](LICENSE)) |
-| Latest Release | No Release published yet (checked on 2026-12-15) — size: not applicable |
 | Repository size | Not available: the GitHub API reported `0 KB` on 2026-12-15 (value not yet computed by GitHub). The *Repo Size* badge above shows the live value. |
 
 ### Features
@@ -167,17 +164,6 @@ The package can be imported in three ways:
 | **3. Display** | Show Corridors / Walls, colours | Display only, does not regenerate. |
 | **4. Debug** | Gizmos | Triangulation, spanning tree, room centres (Scene view). |
 
-### Releases
-
-The [Releases page](https://github.com/Ritail/Unity_2D_Architectural_Generator/releases) is where versioned snapshots of the project are published. Each GitHub Release automatically provides the source code of that version as `.zip` and `.tar.gz` archives, and can include additional attached files (for example an exported `.unitypackage` of the generator).
-
-**Current status:** no Release has been published yet (checked on 2026-12-15). Until one is available, use [Installation](#installation) (clone, ZIP download or Git URL).
-
-To use a Release once published:
-
-1. Open the Releases page and pick a version.
-2. Download the source archive and open it as described in *Option A*, **or** download the attached `.unitypackage` (if provided) and import it with *Assets → Import Package → Custom Package...*.
-
 ### Dependencies
 
 | Scope | Dependency |
@@ -206,9 +192,8 @@ The full list is in [`Packages/manifest.json`](Packages/manifest.json).
 5. [Structure du repository](#structure-du-repository)
 6. [Installation](#installation-1)
 7. [Utilisation](#utilisation)
-8. [Releases](#releases-1)
-9. [Dépendances](#dépendances)
-10. [Crédits et licence](#crédits-et-licence)
+8. [Dépendances](#dépendances)
+9. [Crédits et licence](#crédits-et-licence)
 
 ### Présentation
 
@@ -239,7 +224,6 @@ Le résultat ne dépend que du **seed** : un même seed produit toujours le mêm
 | Package | `com.ritail.procedural-dungeon-generator` 1.0.0 (Unity `6000.0` minimum) |
 | Namespace / Assembly | `Unity2DArchitecturalGenerator` / `Unity2DArchitecturalGenerator.DungeonGenerator` |
 | Licence | MIT (voir [LICENSE](LICENSE)) |
-| Dernière Release | Aucune Release publiée pour l'instant (vérifié le 15/12/2026) — poids : non applicable |
 | Poids du repository | Non disponible : l'API GitHub indiquait `0 KB` le 15/12/2026 (valeur pas encore calculée par GitHub). Le badge *Repo Size* en haut affiche la valeur à jour. |
 
 ### Fonctionnalités
@@ -347,17 +331,6 @@ Le package peut être importé de trois façons :
 | | Wall Scale | Finesse des murs : 1 case de salle = N×N cases de mur (min 2, défaut 3). |
 | **3. Display** | Show Corridors / Walls, couleurs | Affichage seulement, ne relance pas la génération. |
 | **4. Debug** | Gizmos | Triangulation, arbre couvrant, centres des salles (vue Scene). |
-
-### Releases
-
-La [page Releases](https://github.com/Ritail/Unity_2D_Architectural_Generator/releases) est l'endroit où sont publiées les versions figées du projet. Chaque Release GitHub fournit automatiquement le code source de la version en archives `.zip` et `.tar.gz`, et peut contenir des fichiers joints supplémentaires (par exemple un `.unitypackage` exporté du générateur).
-
-**État actuel :** aucune Release n'a encore été publiée (vérifié le 15/12/2026). En attendant, utiliser l'[Installation](#installation-1) (clone, téléchargement ZIP ou URL Git).
-
-Pour utiliser une Release une fois publiée :
-
-1. Ouvrir la page Releases et choisir une version.
-2. Télécharger l'archive du code source et l'ouvrir comme décrit dans l'*Option A*, **ou** télécharger le `.unitypackage` joint (s'il est fourni) et l'importer via *Assets → Import Package → Custom Package...*.
 
 ### Dépendances
 
