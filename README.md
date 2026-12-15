@@ -56,7 +56,7 @@ The result depends only on the **seed**: the same seed always produces the same 
 | Package | `com.ritail.procedural-dungeon-generator` 1.0.0 (minimum Unity `6000.0`) |
 | Namespace / Assembly | `Unity2DArchitecturalGenerator` / `Unity2DArchitecturalGenerator.DungeonGenerator` |
 | License | MIT (see [LICENSE](LICENSE)) |
-| Repository size | Not available: the GitHub API reported `0 KB` on 2026-12-15 (value not yet computed by GitHub). The *Repo Size* badge above shows the live value. |
+| Repository size | **156 KB** on GitHub (compressed Git storage, GitHub API, 2026-12-15) — about **8.1 MB** of project files once cloned (100 tracked files) |
 
 ### Features
 
@@ -224,7 +224,7 @@ Le résultat ne dépend que du **seed** : un même seed produit toujours le mêm
 | Package | `com.ritail.procedural-dungeon-generator` 1.0.0 (Unity `6000.0` minimum) |
 | Namespace / Assembly | `Unity2DArchitecturalGenerator` / `Unity2DArchitecturalGenerator.DungeonGenerator` |
 | Licence | MIT (voir [LICENSE](LICENSE)) |
-| Poids du repository | Non disponible : l'API GitHub indiquait `0 KB` le 15/12/2026 (valeur pas encore calculée par GitHub). Le badge *Repo Size* en haut affiche la valeur à jour. |
+| Poids du repository | **156 Ko** sur GitHub (stockage Git compressé, API GitHub, 15/12/2026) — environ **8,1 Mo** de fichiers une fois cloné (100 fichiers suivis) |
 
 ### Fonctionnalités
 
