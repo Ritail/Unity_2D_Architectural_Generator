@@ -1,0 +1,21 @@
+{
+  "name": "com.ritail.procedural-dungeon-generator",
+  "displayName": "Procedural Dungeon Generator",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "description": "Génération procédurale de donjons 2D sur Tilemap : découpage BSP, triangulation de Delaunay, arbre couvrant de Kruskal, couloirs en L, portes et murs.\n\n2D procedural dungeon generation on Tilemaps: BSP splitting, Delaunay triangulation, Kruskal spanning tree, L-shaped corridors, doors and walls.",
+  "keywords": [
+    "procedural",
+    "dungeon",
+    "generation",
+    "tilemap",
+    "bsp",
+    "delaunay"
+  ],
+  "author": {
+    "name": "Ritail"
+  },
+  "dependencies": {
+    "com.unity.modules.tilemap": "1.0.0"
+  }
+}
